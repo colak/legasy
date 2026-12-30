@@ -11,7 +11,7 @@
 </head>
 <body>
 
-<header><img src="/neme_white.svg" width=60 height=60 alt="NeMe logo" class="logo"></header>
+<header><img src="/neme.svg" width=60 height=60 alt="NeMe logo" class="logo"></header>
 
 	<main>
 		<h1>410 Gone</h1>
